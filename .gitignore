@@ -1,5 +1,18 @@
+# Models
 *.h5
+
+# Numpy data
 *.npy
+
+# Dataset folders
 dataset/
 augmented_dataset/
+HSV/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+
+# Training history
 history/
