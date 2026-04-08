@@ -1,0 +1,5 @@
+*.h5
+*.npy
+dataset/
+augmented_dataset/
+history/
